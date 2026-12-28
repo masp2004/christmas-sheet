@@ -72,8 +72,8 @@ public class TicTacToeHamster {
 	/**
 	 * @see de.hamstersimulator.objectsfirst.external.model.Hamster#readNumber(String)
 	 */
-	public int readNumber(final String number) {
-		return hamster.readNumber(number);
+	public int readNumber(final String prompt) {
+		return hamster.readNumber(prompt);
 	}
 
 	/**
