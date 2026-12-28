@@ -25,7 +25,7 @@ public class Grid {
 
 	/**
 	 * checks if the given areaNr has a matching Area on the Grid. In the default
-	 * case of a 3x3 Grid, this is equivalent to checking for 0 < areaNr < 8.
+	 * case of a 3x3 Grid, this is equivalent to checking for 0 <= areaNr <= 8.
 	 *
 	 * @param areaNr the number to be checked for an Area
 	 * @return true if the number is valid, false otherwise
@@ -95,7 +95,7 @@ public class Grid {
 		assert (areaNr >= 0);
 		assert (areaNr < TOTAL_ROW_NUMBER * TOTAL_COLUMN_NUMBER);
 
-		final int areaRow = (int) Math.floor((float) areaNr / TOTAL_COLUMN_NUMBER);
+		final int areaRow = areaNr / TOTAL_COLUMN_NUMBER;
 		final int areaColumn = areaNr % TOTAL_COLUMN_NUMBER;
 
 		return areaToTerritoryLocation(areaRow, areaColumn);
@@ -136,10 +136,10 @@ public class Grid {
 	}
 
 	/**
-	 * returns an Area's row on the Grid
+	 * returns an Area's column on the Grid
 	 *
 	 * @param area the Area
-	 * @return the row on the Grid
+	 * @return the column on the Grid
 	 * @requires areas.contains(area)
 	 */
 	private int getColumnOfArea(final Area area) {

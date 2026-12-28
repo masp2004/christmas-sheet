@@ -4,8 +4,8 @@ import de.hamstersimulator.objectsfirst.external.model.Hamster;
 import de.hamstersimulator.objectsfirst.external.simple.game.SimpleHamsterGame;
 
 /**
- * The hamster starts with the exact amount of grains that can be put down in a
- * game where the whole board is covered.
+ * The hamster starts with more than enough grains for a game where the whole
+ * board is covered.
  */
 public class TicTacToeHamsterGame extends SimpleHamsterGame {
 	private final Grid grid;
